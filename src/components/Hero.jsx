@@ -1,0 +1,1 @@
+import React from 'react'; import profilePic from '../assets/saurabh.png'; export default function Hero(){return <section className='p-20 text-center'><img src={profilePic} alt='Saurabh Kumar' className='w-32 h-32 mx-auto rounded-full'/><h1 className='text-3xl font-bold'>Saurabh Kumar</h1><p>Full Stack Developer</p></section>}
